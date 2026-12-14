@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://money-x-review.t7686294-cell.github.io/sitemap.xml
+Sitemap: https://moneyxpro.uno/sitemap.xml
